@@ -1,0 +1,137 @@
+.app-container {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  min-height: 100vh;
+}
+
+/* ---------------- TOP MOTTO BAR ---------------- */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 50px; /* more space left & right */
+  font-size: 16px; /* increased font size */
+  font-weight: bold;
+  color: #fff;
+  background: #002060; /* Navy Blue */
+}
+
+/* ---------------- MAIN HEADER ---------------- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 60px; /* more top + side space */
+  border-bottom: 5px solid #800000; /* Maroon border */
+  background-color: #fff;
+  flex-wrap: wrap;
+}
+
+/* Left side (logo + text) */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 30px; /* more space between logo and text */
+  flex: 1;
+  min-width: 250px;
+}
+
+.logo {
+  height: 140px; /* bigger logo */
+  width: auto;
+  margin-top: 10px;
+}
+
+.college-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.university-name {
+  margin: 4px 0;
+  font-weight: bold;
+}
+
+.university-name:first-child {
+  font-size: 34px; /* Tamil name larger */
+  color: #800000; /* Maroon */
+}
+
+.university-name:nth-child(2) {
+  font-size: 26px; /* Subtitle larger */
+  color: #444;
+}
+
+.university-name:nth-child(3) {
+  font-size: 32px; /* English name larger */
+  color: #002060; /* Navy Blue */
+}
+
+.university-info {
+  font-size: 18px; /* increased */
+  color: #555;
+  margin-top: 8px;
+  line-height: 1.6;
+}
+
+/* Right side founder */
+.header-right .founder {
+  height: 180px; /* larger */
+  width: auto;
+  margin-top: 10px;
+  margin-right: 20px;
+}
+
+/* ---------------- PAGE TITLE ---------------- */
+.page-title {
+  text-align: center;
+  font-size: 28px; /* bigger */
+  margin: 30px 0;
+  font-weight: bold;
+  color: #800000; /* Maroon */
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+    padding: 25px;
+  }
+  .header-left {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+  .logo {
+    height: 100px;
+  }
+  .college-text {
+    align-items: center;
+  }
+  .university-name {
+    text-align: center;
+  }
+  .university-name:first-child {
+    font-size: 28px;
+  }
+  .university-name:nth-child(2) {
+    font-size: 22px;
+  }
+  .university-name:nth-child(3) {
+    font-size: 26px;
+  }
+  .university-info {
+    font-size: 14px;
+    text-align: center;
+  }
+  .header-right {
+    margin-top: 20px;
+  }
+  .header-right .founder {
+    height: 130px;
+  }
+  .page-title {
+    font-size: 22px;
+  }
+}
